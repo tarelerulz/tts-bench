@@ -10,10 +10,21 @@ CPU/governor/temperature/throttle log. Standard-library Python only. See the doc
 - Run on an idle machine, performance governor. Send back the JSON: it records the machine and binary hashes.
 - This tests SPEED only. Listen to the WAVs (they are written to a temp folder) before judging quality.
 
-## Result (Raspberry Pi 400, Cortex-A72 x4 @1800 MHz, 9 timed runs per cell, never throttled)
-Stock audio.cpp `audiocpp_cli` vs `hn-fast` (same heart-nano model, same texts): 1 thread 2.79-4.24x faster, 4 threads 2.23-4.22x
-(long text: 704 -> 167 ms for 42.6 s of speech). Audio lengths agree within 5%. Full data: results-pi400-2026-11-25.json.
-Not tested: other hardware, other TTS models, audio quality by ear.
+## Results (Raspberry Pi 400, Cortex-A72 x4 @1800 MHz, never throttled, heart-nano original model)
+**Against current upstream audio.cpp main (`94d78026`, built Release, sanotts only), 4 threads, 9 timed runs per cell:**
+
+| text | audio | upstream main | hn-fast | speedup |
+|---|---|---|---|---|
+| short | 3.4 s | 73 ms | 39 ms | 1.87x |
+| sentence | 6.9 s | 102 ms | 50 ms | 2.04x |
+| paragraph | 15.5 s | 205 ms | 82 ms | 2.50x |
+| long (email) | 42.6 s | 411 ms | 162 ms | 2.54x |
+
+Data: `results-pi400-vs-upstream-main-2026-11-25.json`.
+
+**Correction:** an earlier version of this README quoted 2.2-4.2x. That was against an older audio.cpp build (commit `ff1bcc45`, Sep 2026), which upstream has since made much faster (long text 704 -> 411 ms). Always state which baseline you compare against. The old data is kept in `results-pi400-2026-11-25.json`.
+
+Audio lengths agree within 5%. Not tested: other hardware, other TTS models, audio quality by ear.
 
 ## Quick start
 ```

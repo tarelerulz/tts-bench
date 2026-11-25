@@ -1,0 +1,272 @@
+{
+ "machine": {
+  "model": "Raspberry Pi 400 Rev 1.0",
+  "cpu": "Cortex-A72",
+  "cores": 4,
+  "kernel": "6.12.118-lean",
+  "governor": "performance",
+  "mhz_now": "1800000",
+  "ram_kb": "3892036",
+  "load": [
+   1.4287109375,
+   1.95263671875,
+   1.9541015625
+  ]
+ },
+ "temp_start_C": 47.225,
+ "throttled_start": "throttled=0x0",
+ "engines": {
+  "main": {
+   "path": "audio.cpp@94d78026/audiocpp_cli",
+   "sha256": "972faec60fd689e4"
+  },
+  "pr1": {
+   "path": "audio.cpp@94d78026+espeak-voice-cache/audiocpp_cli",
+   "sha256": "de9cf43b1d03d406"
+  },
+  "hnfast": {
+   "path": "hn-fast",
+   "sha256": "62431359f3a41896"
+  }
+ },
+ "results": {
+  "4 thread(s) | short (1 clause)": {
+   "engines": {
+    "main": {
+     "median_ms": 73,
+     "best_ms": 70,
+     "p90_ms": 74,
+     "audio_ms": 3413,
+     "rtf": 0.0214,
+     "all_ms": [
+      74,
+      73,
+      70,
+      73,
+      73,
+      72,
+      74,
+      85,
+      73
+     ]
+    },
+    "pr1": {
+     "median_ms": 71,
+     "best_ms": 70,
+     "p90_ms": 74,
+     "audio_ms": 3413,
+     "rtf": 0.0207,
+     "all_ms": [
+      70,
+      73,
+      70,
+      70,
+      74,
+      87,
+      72,
+      71,
+      71
+     ]
+    },
+    "hnfast": {
+     "median_ms": 39,
+     "best_ms": 37,
+     "p90_ms": 42,
+     "audio_ms": 3413,
+     "rtf": 0.0114,
+     "all_ms": [
+      39,
+      40,
+      39,
+      38,
+      37,
+      47,
+      38,
+      38,
+      42
+     ]
+    }
+   },
+   "audio_length_agrees_5pct": true
+  },
+  "4 thread(s) | sentence": {
+   "engines": {
+    "main": {
+     "median_ms": 102,
+     "best_ms": 98,
+     "p90_ms": 103,
+     "audio_ms": 6901,
+     "rtf": 0.0147,
+     "all_ms": [
+      123,
+      101,
+      98,
+      99,
+      99,
+      102,
+      103,
+      102,
+      102
+     ]
+    },
+    "pr1": {
+     "median_ms": 99,
+     "best_ms": 96,
+     "p90_ms": 109,
+     "audio_ms": 6901,
+     "rtf": 0.0143,
+     "all_ms": [
+      99,
+      109,
+      133,
+      105,
+      98,
+      98,
+      109,
+      96,
+      96
+     ]
+    },
+    "hnfast": {
+     "median_ms": 50,
+     "best_ms": 48,
+     "p90_ms": 63,
+     "audio_ms": 6901,
+     "rtf": 0.0073,
+     "all_ms": [
+      48,
+      51,
+      50,
+      50,
+      54,
+      63,
+      49,
+      68,
+      48
+     ]
+    }
+   },
+   "audio_length_agrees_5pct": true
+  },
+  "4 thread(s) | paragraph": {
+   "engines": {
+    "main": {
+     "median_ms": 205,
+     "best_ms": 170,
+     "p90_ms": 233,
+     "audio_ms": 15525,
+     "rtf": 0.0132,
+     "all_ms": [
+      175,
+      233,
+      173,
+      215,
+      172,
+      272,
+      170,
+      205,
+      219
+     ]
+    },
+    "pr1": {
+     "median_ms": 170,
+     "best_ms": 168,
+     "p90_ms": 172,
+     "audio_ms": 15525,
+     "rtf": 0.011,
+     "all_ms": [
+      170,
+      169,
+      171,
+      168,
+      171,
+      183,
+      172,
+      168,
+      169
+     ]
+    },
+    "hnfast": {
+     "median_ms": 82,
+     "best_ms": 73,
+     "p90_ms": 96,
+     "audio_ms": 15525,
+     "rtf": 0.0053,
+     "all_ms": [
+      74,
+      73,
+      87,
+      96,
+      82,
+      108,
+      88,
+      74,
+      77
+     ]
+    }
+   },
+   "audio_length_agrees_5pct": true
+  },
+  "4 thread(s) | long (email)": {
+   "engines": {
+    "main": {
+     "median_ms": 411,
+     "best_ms": 393,
+     "p90_ms": 486,
+     "audio_ms": 42555,
+     "rtf": 0.0097,
+     "all_ms": [
+      486,
+      404,
+      400,
+      448,
+      488,
+      393,
+      411,
+      408,
+      423
+     ]
+    },
+    "pr1": {
+     "median_ms": 422,
+     "best_ms": 399,
+     "p90_ms": 461,
+     "audio_ms": 42555,
+     "rtf": 0.0099,
+     "all_ms": [
+      406,
+      411,
+      399,
+      424,
+      426,
+      468,
+      422,
+      461,
+      400
+     ]
+    },
+    "hnfast": {
+     "median_ms": 162,
+     "best_ms": 156,
+     "p90_ms": 180,
+     "audio_ms": 42555,
+     "rtf": 0.0038,
+     "all_ms": [
+      159,
+      200,
+      156,
+      178,
+      162,
+      180,
+      160,
+      173,
+      158
+     ]
+    }
+   },
+   "audio_length_agrees_5pct": true
+  }
+ },
+ "temp_end_C": 51.121,
+ "throttled_end": "throttled=0x0"
+}
