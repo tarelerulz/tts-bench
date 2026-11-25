@@ -1,0 +1,360 @@
+{
+ "machine": {
+  "model": "Raspberry Pi 400 Rev 1.0",
+  "cpu": "Cortex-A72",
+  "cores": 4,
+  "kernel": "6.12.118-lean",
+  "governor": "performance",
+  "mhz_now": "1800000",
+  "ram_kb": "3892036",
+  "load": [
+   0.1748046875,
+   0.24658203125,
+   0.32763671875
+  ]
+ },
+ "temp_start_C": 42.355,
+ "throttled_start": "throttled=0x0",
+ "engines": {
+  "stock": {
+   "path": "audio.cpp/build/bin/audiocpp_cli",
+   "sha256": "c4dc89e751db35dd"
+  },
+  "fast": {
+   "path": "hn-fast",
+   "sha256": "62431359f3a41896"
+  }
+ },
+ "results": {
+  "1 thread(s) | short (1 clause)": {
+   "engines": {
+    "stock": {
+     "median_ms": 145,
+     "best_ms": 140,
+     "p90_ms": 149,
+     "audio_ms": 3413,
+     "rtf": 0.0426,
+     "all_ms": [
+      154,
+      141,
+      146,
+      140,
+      147,
+      145,
+      149,
+      141,
+      141
+     ]
+    },
+    "fast": {
+     "median_ms": 52,
+     "best_ms": 51,
+     "p90_ms": 53,
+     "audio_ms": 3413,
+     "rtf": 0.0153,
+     "all_ms": [
+      52,
+      53,
+      51,
+      53,
+      51,
+      51,
+      51,
+      54,
+      53
+     ]
+    }
+   },
+   "audio_length_agrees_5pct": true
+  },
+  "1 thread(s) | sentence": {
+   "engines": {
+    "stock": {
+     "median_ms": 261,
+     "best_ms": 250,
+     "p90_ms": 269,
+     "audio_ms": 6901,
+     "rtf": 0.0378,
+     "all_ms": [
+      263,
+      269,
+      259,
+      255,
+      267,
+      250,
+      271,
+      261,
+      253
+     ]
+    },
+    "fast": {
+     "median_ms": 78,
+     "best_ms": 76,
+     "p90_ms": 81,
+     "audio_ms": 6901,
+     "rtf": 0.0113,
+     "all_ms": [
+      81,
+      78,
+      76,
+      82,
+      79,
+      77,
+      77,
+      78,
+      78
+     ]
+    }
+   },
+   "audio_length_agrees_5pct": true
+  },
+  "1 thread(s) | paragraph": {
+   "engines": {
+    "stock": {
+     "median_ms": 526,
+     "best_ms": 517,
+     "p90_ms": 543,
+     "audio_ms": 15525,
+     "rtf": 0.0339,
+     "all_ms": [
+      521,
+      520,
+      521,
+      537,
+      517,
+      544,
+      535,
+      526,
+      543
+     ]
+    },
+    "fast": {
+     "median_ms": 136,
+     "best_ms": 135,
+     "p90_ms": 141,
+     "audio_ms": 15525,
+     "rtf": 0.0088,
+     "all_ms": [
+      135,
+      135,
+      137,
+      136,
+      139,
+      141,
+      136,
+      136,
+      145
+     ]
+    }
+   },
+   "audio_length_agrees_5pct": true
+  },
+  "1 thread(s) | long (email)": {
+   "engines": {
+    "stock": {
+     "median_ms": 1358,
+     "best_ms": 1344,
+     "p90_ms": 1364,
+     "audio_ms": 42555,
+     "rtf": 0.0319,
+     "all_ms": [
+      1364,
+      1357,
+      1366,
+      1363,
+      1345,
+      1344,
+      1358,
+      1357,
+      1362
+     ]
+    },
+    "fast": {
+     "median_ms": 320,
+     "best_ms": 319,
+     "p90_ms": 326,
+     "audio_ms": 42555,
+     "rtf": 0.0075,
+     "all_ms": [
+      328,
+      320,
+      326,
+      324,
+      319,
+      320,
+      321,
+      320,
+      320
+     ]
+    }
+   },
+   "audio_length_agrees_5pct": true
+  },
+  "4 thread(s) | short (1 clause)": {
+   "engines": {
+    "stock": {
+     "median_ms": 87,
+     "best_ms": 83,
+     "p90_ms": 123,
+     "audio_ms": 3413,
+     "rtf": 0.0255,
+     "all_ms": [
+      102,
+      84,
+      93,
+      87,
+      125,
+      87,
+      84,
+      123,
+      83
+     ]
+    },
+    "fast": {
+     "median_ms": 39,
+     "best_ms": 38,
+     "p90_ms": 57,
+     "audio_ms": 3413,
+     "rtf": 0.0113,
+     "all_ms": [
+      38,
+      44,
+      43,
+      57,
+      72,
+      38,
+      38,
+      38,
+      39
+     ]
+    }
+   },
+   "audio_length_agrees_5pct": true
+  },
+  "4 thread(s) | sentence": {
+   "engines": {
+    "stock": {
+     "median_ms": 142,
+     "best_ms": 132,
+     "p90_ms": 161,
+     "audio_ms": 6901,
+     "rtf": 0.0206,
+     "all_ms": [
+      164,
+      161,
+      141,
+      132,
+      142,
+      156,
+      139,
+      150,
+      135
+     ]
+    },
+    "fast": {
+     "median_ms": 51,
+     "best_ms": 49,
+     "p90_ms": 56,
+     "audio_ms": 6901,
+     "rtf": 0.0074,
+     "all_ms": [
+      58,
+      50,
+      52,
+      49,
+      50,
+      56,
+      51,
+      52,
+      50
+     ]
+    }
+   },
+   "audio_length_agrees_5pct": true
+  },
+  "4 thread(s) | paragraph": {
+   "engines": {
+    "stock": {
+     "median_ms": 289,
+     "best_ms": 260,
+     "p90_ms": 300,
+     "audio_ms": 15525,
+     "rtf": 0.0186,
+     "all_ms": [
+      260,
+      291,
+      266,
+      280,
+      317,
+      285,
+      289,
+      300,
+      300
+     ]
+    },
+    "fast": {
+     "median_ms": 79,
+     "best_ms": 75,
+     "p90_ms": 90,
+     "audio_ms": 15525,
+     "rtf": 0.0051,
+     "all_ms": [
+      116,
+      78,
+      79,
+      75,
+      77,
+      81,
+      79,
+      90,
+      84
+     ]
+    }
+   },
+   "audio_length_agrees_5pct": true
+  },
+  "4 thread(s) | long (email)": {
+   "engines": {
+    "stock": {
+     "median_ms": 704,
+     "best_ms": 654,
+     "p90_ms": 721,
+     "audio_ms": 42555,
+     "rtf": 0.0165,
+     "all_ms": [
+      704,
+      685,
+      707,
+      728,
+      677,
+      721,
+      695,
+      714,
+      654
+     ]
+    },
+    "fast": {
+     "median_ms": 167,
+     "best_ms": 150,
+     "p90_ms": 178,
+     "audio_ms": 42555,
+     "rtf": 0.0039,
+     "all_ms": [
+      152,
+      174,
+      176,
+      158,
+      159,
+      150,
+      167,
+      198,
+      178
+     ]
+    }
+   },
+   "audio_length_agrees_5pct": true
+  }
+ },
+ "temp_end_C": 50.634,
+ "throttled_end": "throttled=0x0"
+}
