@@ -21,7 +21,7 @@ python3 tts_bench.py --model <sanoTTS-heart-nano-GGUF dir> \
   --espeak-lib <libespeak-ng.so> --espeak-data <espeak-ng-data> \
   --engine stock=<path/to/audiocpp_cli> --engine other=<path/to/other_cli>
 ```
-`hn-fast` in the Pi 400 result is a locally optimized heart-nano build (NEON front end and decoder); its source is not part of this repo.
+`hn-fast` in the Pi 400 result is the NEON-optimized heart-nano build from https://github.com/tarelerulz/hn-fast (needs a small patch to audio.cpp, see that README).
 Please open an issue with your JSON if your numbers differ.
 
 License: MIT.
