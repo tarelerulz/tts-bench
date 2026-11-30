@@ -11,7 +11,7 @@ CPU/governor/temperature/throttle log. Standard-library Python only. See the doc
 - This tests SPEED only. Listen to the WAVs (they are written to a temp folder) before judging quality.
 
 ## Results (Raspberry Pi 400, Cortex-A72 x4 @1800 MHz, never throttled, heart-nano original model)
-**Against current upstream audio.cpp main (`94d78026`, built Release, sanotts only), 4 threads, 9 timed runs per cell:**
+**Against upstream audio.cpp main as of 2026-11-25 (`94d78026`, built Release, sanotts only), 4 threads, 9 timed runs per cell.** audio.cpp has become faster since, so do not read these as the gap with today's version:
 
 | text | audio | upstream main | hn-fast | speedup |
 |---|---|---|---|---|
