@@ -1,4 +1,4 @@
-# TTS speed test kit
+# TTS speed test kit: benchmark text-to-speech engines on a Raspberry Pi
 
 `tts_bench.py` times complete one-shot synthesis runs of any audiocpp_cli-style TTS command on identical texts.
 Interleaved randomized order, warm-up round dropped, median/best/p90 + real-time factor, audio-length sanity check,
@@ -36,3 +36,11 @@ python3 tts_bench.py --model <sanoTTS-heart-nano-GGUF dir> \
 Please open an issue with your JSON if your numbers differ.
 
 License: MIT.
+
+## Related projects
+
+More from [tarelerulz](https://github.com/tarelerulz) (offline speech and AI on the Raspberry Pi 400):
+
+- [hn-fast](https://github.com/tarelerulz/hn-fast): fast CPU build of the sanoTTS heart-nano voice for the Pi 4/400
+- [heart-tts](https://github.com/tarelerulz/heart-tts): fast offline Read Aloud text-to-speech for the Raspberry Pi
+- [pi400-ai-notes](https://github.com/tarelerulz/pi400-ai-notes): measured results for local speech, text-to-speech and LLMs on a Pi 400
